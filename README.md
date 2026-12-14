@@ -16,6 +16,8 @@ Ward-Beck Systems M8205, 1986|19. Wiki page: [M8205 on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [4 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [1 listing](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 ## Circuit description
 
 From [1995 - M8205 - 8205-02-001 - COMPONENT LAYOUT.wp](MANUALS/1995%20-%20M8205%20-%208205-02-001%20-%20COMPONENT%20LAYOUT.wp) page 1 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
