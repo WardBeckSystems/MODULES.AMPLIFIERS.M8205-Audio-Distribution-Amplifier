@@ -16,6 +16,13 @@ _Ward Beck Systems Digital Audio Rackmount Chassis with (x12) M8205 Module Cards
 |---|---|---|
 | 2026|59-12-14 | 356.99 USD | LIVE |
 | 2026|59-12-14 | 513.42 CAD | LIVE |
+| 2026|59-12-15 | 514.99 CAD | LIVE |
+| 2026|59-12-16 | 514.92 CAD | LIVE |
+| 2026|59-12-17 | 517.03 CAD | LIVE |
+| 2026|59-12-18 | 515.53 CAD | LIVE |
+| 2026|59-12-19 | 515.17 CAD | LIVE |
+| 2026|59-12-22 | 513.10 CAD | LIVE |
+| 2026|59-12-23 | 512.21 CAD | LIVE |
 
 ## Description
 
